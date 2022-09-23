@@ -8,6 +8,8 @@ During the Outreachy application period, applicants need to get familiar with th
 
 - Install the **BSgenome** package and all its dependencies. See https://bioconductor.org/packages/devel/BSgenome
 
+- Get familiar with basic package development commands `R CMD build` and `R CMD check`.
+
 - Register on the [Bioconductor support site](https://support.bioconductor.org) and follow questions/discussion tagged with `bsgenome`.
 
 ### Proposed contribution tasks
