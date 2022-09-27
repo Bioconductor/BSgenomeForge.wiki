@@ -2,6 +2,8 @@ Welcome Outreachy applicants!
 
 Please use my email (hpages.on.github at gmail.com) to get in touch with me, or open an issue in this repository to start a discussion (it will be public).
 
+Bioconductor Outreachy applicants are also strongly encouraged to join the #outreachy channel on the community-bioc Slack. First register to the Slack at https://bioc-community.herokuapp.com/, then join the #outreachy channel and quickly introduce yourself (nothing formal, communication on Slack tends to be rather informal).
+
 See https://github.com/Bioconductor/BSgenomeForge#readme for an introduction to BSgenome data packages and some useful links.
 
 During the Outreachy application period, applicants need to get familiar with the current process of making a BSgenome data package. This requires that they install R and Bioconductor _devel_ on their machine (at least the **BSgenome** package and all its dependencies). The contribution tasks listed below will also require that they learn to navigate the wealth of resources available at the [UCSC Genome Browser](https://genome.ucsc.edu) and [NCBI](https://www.ncbi.nlm.nih.gov/assembly).
