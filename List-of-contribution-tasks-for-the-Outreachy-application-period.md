@@ -20,4 +20,4 @@ During the Outreachy application period, applicants need to get familiar with th
 
 ### Proposed contribution tasks
 
-- https://github.com/Bioconductor/GenomeInfoDb/issues/43
+- Register UCSC genome canFam6: https://github.com/Bioconductor/GenomeInfoDb/issues/43
