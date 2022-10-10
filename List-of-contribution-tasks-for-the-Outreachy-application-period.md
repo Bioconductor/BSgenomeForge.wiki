@@ -20,4 +20,4 @@ During the Outreachy application period, applicants need to get familiar with th
 
 ### Proposed contribution tasks
 
-- COMING SOON...
+- https://github.com/Bioconductor/GenomeInfoDb/issues/43
