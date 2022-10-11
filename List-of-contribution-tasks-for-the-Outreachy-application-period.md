@@ -36,7 +36,7 @@ During the Outreachy application period, applicants need to get familiar with th
     - `R CMD check` might produce some `NOTE`s and even some `WARNING`s. These are ok if they existed before your changes. You can check that by taking a look at the daily report produced by our automated builds here: https://bioconductor.org/checkResults/devel/bioc-LATEST/ Make sure to not introduce new `NOTE`s or `WARNING`s!
     - That's it! In normal times, you would also commit your changes and push them but we're not going to do this here :wink: 
 
-4. Register on the [Bioconductor support site](https://support.bioconductor.org) and follow questions/discussion tagged with `bsgenome`.
+4. Register on the [Bioconductor support site](https://support.bioconductor.org) and follow questions/discussions tagged with `bsgenome`.
 
 
 ### Proposed contribution tasks
