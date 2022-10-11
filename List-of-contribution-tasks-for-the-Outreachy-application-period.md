@@ -22,13 +22,13 @@ During the Outreachy application period, applicants need to get familiar with th
 
 ### Preliminary tasks (all applicants)
 
-- Install R and Bioconductor _devel_ (currently BioC 3.16). See https://bioconductor.org/install/
+1. Install R _release_ (4.2) and Bioconductor _devel_ (currently BioC 3.16). See https://bioconductor.org/install/
 
-- Install the **BSgenome** package and all its dependencies. See https://bioconductor.org/packages/devel/BSgenome
+2. Install the **BSgenome** package and all its dependencies. See https://bioconductor.org/packages/devel/BSgenome Then load the package with `library(BSgenome)`, and check the man pages of the following functions or objects: `available.genomes`, `matchPattern`, `alphabetFrequency`, `DNAString`, and `IUPAC_CODE_MAP`. Don't hesitate to run the examples by yourself.
 
-- Get familiar with basic package development commands `R CMD build` and `R CMD check`.
+3. Get familiar with basic R package development commands `R CMD INSTALL`, `R CMD build`, and `R CMD check`.
 
-- Register on the [Bioconductor support site](https://support.bioconductor.org) and follow questions/discussion tagged with `bsgenome`.
+4. Register on the [Bioconductor support site](https://support.bioconductor.org) and follow questions/discussion tagged with `bsgenome`.
 
 
 ### Proposed contribution tasks
