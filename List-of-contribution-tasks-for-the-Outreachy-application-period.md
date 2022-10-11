@@ -26,7 +26,15 @@ During the Outreachy application period, applicants need to get familiar with th
 
 2. Install the **BSgenome** package and all its dependencies. See https://bioconductor.org/packages/devel/BSgenome Then load the package with `library(BSgenome)`, and check the man pages of the following functions or objects: `available.genomes`, `matchPattern`, `alphabetFrequency`, `DNAString`, and `IUPAC_CODE_MAP`. Don't hesitate to run the examples by yourself.
 
-3. Get familiar with basic R package development commands `R CMD INSTALL`, `R CMD build`, and `R CMD check`.
+3. Get familiar with basic R package development commands `R CMD INSTALL`, `R CMD build`, and `R CMD check`. For example:
+    - Clone the **BSgenome** repository (`git clone https://github.com/Bioconductor/BSgenome`). No need to create a fork.
+    - Make a small change to it e.g. modify a man page (including some of its examples) and bump the package version in the `DESCRIPTION` file.
+    - See your changes with `git status` and `git diff`.
+    - Install the locally modified package with `R CMD INSTALL`.
+    - In a fresh R session, load the package and check that your changes look _as expected_ e.g. open the man page that you modified and observe your changes there. Also check `packageVersion("BSgenome")`.
+    - Finally run `R CMD build` on the locally modified package, followed by `R CMD check`. Note that `R CMD check` should _always_ be run on the _source tarball_ produced by `R CMD build`.
+    - `R CMD check` might produce some `NOTE`s and even some `WARNING`s. These are ok if they existed before your changes. You can check that by taking a look at the daily report produced by our automated builds here: https://bioconductor.org/checkResults/devel/bioc-LATEST/ Make sure to not introduce new `NOTE`s or `WARNING`s!
+    - That's it! In normal times, you would also commit your changes and push them but we're not going to do this here :wink: 
 
 4. Register on the [Bioconductor support site](https://support.bioconductor.org) and follow questions/discussion tagged with `bsgenome`.
 
