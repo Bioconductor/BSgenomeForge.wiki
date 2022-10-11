@@ -11,7 +11,9 @@ During the Outreachy application period, applicants need to get familiar with th
 
 ### System requirements
 
-- A computer with Linux, Mac OS, or other Unix-like OS.
+- A computer with Linux, Mac OS, or other Unix-like OS. Make sure the system is a 64-bit system.
+
+- At least 6GB of RAM.
 
 - A hard drive with at least 20 GB of free space.
 
