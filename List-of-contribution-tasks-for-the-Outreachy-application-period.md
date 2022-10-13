@@ -44,3 +44,5 @@ During the Outreachy application period, applicants need to get familiar with th
 - Register UCSC genome canFam6: https://github.com/Bioconductor/GenomeInfoDb/issues/43
 
 - Register NCBI assembly Dog10K_Boxer_Tasha: https://github.com/Bioconductor/GenomeInfoDb/issues/44
+
+- Link canFam6 to Dog10K_Boxer_Tasha: https://github.com/Bioconductor/GenomeInfoDb/issues/45
