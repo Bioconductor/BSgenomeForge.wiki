@@ -43,7 +43,7 @@ During the Outreachy application period, applicants need to get familiar with th
 
 Tasks in a given group are closely related. If possible, try to choose your first task from a group where no task has an assignee yet. Although it's not a requirement that the tasks in a given group be completed by the same applicant, it will be a more interesting learning experience if they are.
 
-#### First group of tasks
+#### First group of tasks (Dog)
 
 - Register UCSC genome canFam6: https://github.com/Bioconductor/GenomeInfoDb/issues/43
 
@@ -51,7 +51,7 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 - Link canFam6 to Dog10K_Boxer_Tasha: https://github.com/Bioconductor/GenomeInfoDb/issues/45
 
-#### Second group of tasks
+#### Second group of tasks (Frog)
 
 - Register UCSC genome xenTro10: https://github.com/Bioconductor/GenomeInfoDb/issues/46
 
@@ -59,7 +59,7 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 - Link xenTro10 to UCB_Xtro_10.0: https://github.com/Bioconductor/GenomeInfoDb/issues/48
 
-#### Third group of tasks
+#### Third group of tasks (Cat)
 
 - Register UCSC genome felCat9: https://github.com/Bioconductor/GenomeInfoDb/issues/49
 
