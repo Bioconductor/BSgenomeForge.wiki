@@ -54,3 +54,5 @@ During the Outreachy application period, applicants need to get familiar with th
 - Register UCSC genome xenTro10: https://github.com/Bioconductor/GenomeInfoDb/issues/46
 
 - Register NCBI assembly UCB_Xtro_10.0: https://github.com/Bioconductor/GenomeInfoDb/issues/47
+
+- Link xenTro10 to UCB_Xtro_10.0: https://github.com/Bioconductor/GenomeInfoDb/issues/48
