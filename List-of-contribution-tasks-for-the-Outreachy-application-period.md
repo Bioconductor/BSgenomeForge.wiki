@@ -64,3 +64,5 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 - Register UCSC genome felCat9: https://github.com/Bioconductor/GenomeInfoDb/issues/49
 
 - Register NCBI assembly Felis_catus_9.0: https://github.com/Bioconductor/GenomeInfoDb/issues/50
+
+- Link felCat9 to Felis_catus_9.0: https://github.com/Bioconductor/GenomeInfoDb/issues/51
