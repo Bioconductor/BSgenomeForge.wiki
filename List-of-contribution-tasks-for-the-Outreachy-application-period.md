@@ -41,7 +41,7 @@ During the Outreachy application period, applicants need to get familiar with th
 
 ### Proposed contribution tasks
 
-If possible, try to choose a task from a group where no task has an assignee yet. Although it's not a requirement that the tasks in a given group be completed by the same applicant, it will be a more interesting learning experience if they are.
+Tasks in a given group are closely related. If possible, try to choose your first task from a group where no task has an assignee yet. Although it's not a requirement that the tasks in a given group be completed by the same applicant, it will be a more interesting learning experience if they are.
 
 #### First group of tasks
 
