@@ -58,3 +58,7 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 - Register NCBI assembly UCB_Xtro_10.0: https://github.com/Bioconductor/GenomeInfoDb/issues/47
 
 - Link xenTro10 to UCB_Xtro_10.0: https://github.com/Bioconductor/GenomeInfoDb/issues/48
+
+#### Third group of tasks
+
+- Register UCSC genome felCat9: https://github.com/Bioconductor/GenomeInfoDb/issues/49
