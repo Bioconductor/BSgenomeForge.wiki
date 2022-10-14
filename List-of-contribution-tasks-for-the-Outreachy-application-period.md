@@ -66,3 +66,7 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 - Register NCBI assembly Felis_catus_9.0: https://github.com/Bioconductor/GenomeInfoDb/issues/50
 
 - Link felCat9 to Felis_catus_9.0: https://github.com/Bioconductor/GenomeInfoDb/issues/51
+
+#### Remember to record your contributions on Outreachy
+
+You can record your contributions on Outreachy for this project at https://www.outreachy.org/outreachy-december-2022-internship-round/communities/bioconductor/refactor-the-bsgenomeforge-tools/contributions/
