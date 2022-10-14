@@ -47,4 +47,4 @@ During the Outreachy application period, applicants need to get familiar with th
 
 - Link canFam6 to Dog10K_Boxer_Tasha: https://github.com/Bioconductor/GenomeInfoDb/issues/45
 
-- Register UCSC genome xenTro10: issue #46
+- Register UCSC genome xenTro10: https://github.com/Bioconductor/GenomeInfoDb/issues/46
