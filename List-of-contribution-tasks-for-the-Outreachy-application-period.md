@@ -63,6 +63,10 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 - Link xenTro10 to UCB_Xtro_10.0: https://github.com/Bioconductor/GenomeInfoDb/issues/48
 
+- Forge BSgenome package for UCSC genome xenTro10: https://github.com/Bioconductor/BSgenome/issues/40
+
+- Forge BSgenome package for NCBI assembly UCB_Xtro_10.0: https://github.com/Bioconductor/BSgenome/issues/41
+
 #### Third group of tasks (Cat)
 
 - Register UCSC genome felCat9: https://github.com/Bioconductor/GenomeInfoDb/issues/49
