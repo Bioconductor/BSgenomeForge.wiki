@@ -51,6 +51,8 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 - Link canFam6 to Dog10K_Boxer_Tasha: https://github.com/Bioconductor/GenomeInfoDb/issues/45
 
+- Forge BSgenome package for UCSC genome canFam6: https://github.com/Bioconductor/BSgenome/issues/38
+
 #### Second group of tasks (Frog)
 
 - Register UCSC genome xenTro10: https://github.com/Bioconductor/GenomeInfoDb/issues/46
