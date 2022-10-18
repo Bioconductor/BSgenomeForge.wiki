@@ -51,6 +51,8 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 - Link canFam6 to Dog10K_Boxer_Tasha: https://github.com/Bioconductor/GenomeInfoDb/issues/45
 
+- Enable "offline mode" for canFam6: https://github.com/Bioconductor/GenomeInfoDb/issues/55
+
 - Forge BSgenome package for UCSC genome canFam6: https://github.com/Bioconductor/BSgenome/issues/38
 
 - Forge BSgenome package for NCBI assembly Dog10K_Boxer_Tasha: https://github.com/Bioconductor/BSgenome/issues/39
