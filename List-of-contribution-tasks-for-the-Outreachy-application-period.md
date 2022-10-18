@@ -65,6 +65,8 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 - Link xenTro10 to UCB_Xtro_10.0: https://github.com/Bioconductor/GenomeInfoDb/issues/48
 
+- Enable "offline mode" for xenTro10: https://github.com/Bioconductor/GenomeInfoDb/issues/56
+
 - Forge BSgenome package for UCSC genome xenTro10: https://github.com/Bioconductor/BSgenome/issues/40
 
 - Forge BSgenome package for NCBI assembly UCB_Xtro_10.0: https://github.com/Bioconductor/BSgenome/issues/41
@@ -76,6 +78,8 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 - Register NCBI assembly Felis_catus_9.0: https://github.com/Bioconductor/GenomeInfoDb/issues/50
 
 - Link felCat9 to Felis_catus_9.0: https://github.com/Bioconductor/GenomeInfoDb/issues/51
+
+- Enable "offline mode" for felCat9: https://github.com/Bioconductor/GenomeInfoDb/issues/57
 
 - Forge BSgenome package for UCSC genome felCat9: https://github.com/Bioconductor/BSgenome/issues/42
 
