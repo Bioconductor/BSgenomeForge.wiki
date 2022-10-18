@@ -53,9 +53,9 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 - Enable "offline mode" for canFam6: https://github.com/Bioconductor/GenomeInfoDb/issues/55
 
-- Forge BSgenome package for UCSC genome canFam6: https://github.com/Bioconductor/BSgenome/issues/38
+- Forge BSgenome data package for UCSC genome canFam6: https://github.com/Bioconductor/BSgenome/issues/38
 
-- Forge BSgenome package for NCBI assembly Dog10K_Boxer_Tasha: https://github.com/Bioconductor/BSgenome/issues/39
+- Forge BSgenome data package for NCBI assembly Dog10K_Boxer_Tasha: https://github.com/Bioconductor/BSgenome/issues/39
 
 #### Second group of tasks (Frog)
 
@@ -67,9 +67,9 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 - Enable "offline mode" for xenTro10: https://github.com/Bioconductor/GenomeInfoDb/issues/56
 
-- Forge BSgenome package for UCSC genome xenTro10: https://github.com/Bioconductor/BSgenome/issues/40
+- Forge BSgenome data package for UCSC genome xenTro10: https://github.com/Bioconductor/BSgenome/issues/40
 
-- Forge BSgenome package for NCBI assembly UCB_Xtro_10.0: https://github.com/Bioconductor/BSgenome/issues/41
+- Forge BSgenome data package for NCBI assembly UCB_Xtro_10.0: https://github.com/Bioconductor/BSgenome/issues/41
 
 #### Third group of tasks (Cat)
 
@@ -81,9 +81,9 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 - Enable "offline mode" for felCat9: https://github.com/Bioconductor/GenomeInfoDb/issues/57
 
-- Forge BSgenome package for UCSC genome felCat9: https://github.com/Bioconductor/BSgenome/issues/42
+- Forge BSgenome data package for UCSC genome felCat9: https://github.com/Bioconductor/BSgenome/issues/42
 
-- Forge BSgenome package for NCBI assembly Felis_catus_9.0: https://github.com/Bioconductor/BSgenome/issues/43
+- Forge BSgenome data package for NCBI assembly Felis_catus_9.0: https://github.com/Bioconductor/BSgenome/issues/43
 
 #### Remember to record your contributions on Outreachy
 
