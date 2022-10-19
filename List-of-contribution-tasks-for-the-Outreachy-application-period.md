@@ -1,8 +1,8 @@
 Welcome Outreachy applicants!
 
-Please use my email (hpages.on.github at gmail.com) to get in touch with me, or open an issue in this repository to start a discussion (it will be public).
+If you are interested to work on the "Refactor the BSgenomeForge tools" project, please get in touch with me. You can use my email (hpages.on.github at gmail.com) or direct message me (Hervé Pagès) on the community-bioc Slack at https://bioc-community.herokuapp.com/ (you'll need to register first). Quickly introduce yourself, nothing formal.
 
-Bioconductor Outreachy applicants are also strongly encouraged to join the #outreachy channel on the community-bioc Slack. First register to the Slack at https://bioc-community.herokuapp.com/, then join the #outreachy channel and quickly introduce yourself (nothing formal, communication on Slack tends to be rather informal).
+Bioconductor Outreachy applicants are also strongly encouraged to join the #outreachy channel on the community-bioc Slack.
 
 See https://github.com/Bioconductor/BSgenomeForge#readme for an introduction to BSgenome data packages and some useful links.
 
