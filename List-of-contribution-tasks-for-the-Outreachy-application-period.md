@@ -1,4 +1,4 @@
-### Welcome Outreachy applicants!
+## Welcome Outreachy applicants!
 
 If you are interested to work on the "Refactor the BSgenomeForge tools" project, please get in touch with me. You can use my email (hpages.on.github at gmail.com), or direct message me (Hervé Pagès) on the community-bioc Slack at https://bioc-community.herokuapp.com/ (you'll need to register first). Quickly introduce yourself, nothing formal.
 
@@ -9,7 +9,7 @@ See https://github.com/Bioconductor/BSgenomeForge#readme for an introduction to 
 During the Outreachy application period, applicants need to get familiar with the current process of making a BSgenome data package. This requires that they install R and Bioconductor _devel_ on their machine (at least the **BSgenome** package and all its dependencies). The contribution tasks listed below will also require that they learn to navigate the wealth of resources available at the [UCSC Genome Browser](https://genome.ucsc.edu) and [NCBI](https://www.ncbi.nlm.nih.gov/assembly).
 
 
-### System requirements
+## System requirements
 
 - A computer with Linux, Mac OS, or other Unix-like OS. Make sure the system is a 64-bit system.
 
@@ -20,7 +20,7 @@ During the Outreachy application period, applicants need to get familiar with th
 - A good internet connection.
 
 
-### Preliminary tasks (all applicants)
+## Preliminary tasks (all applicants)
 
 1. Install R _release_ (4.2) and Bioconductor _devel_ (currently BioC 3.16). See https://bioconductor.org/install/
 
@@ -39,11 +39,11 @@ During the Outreachy application period, applicants need to get familiar with th
 4. Register on the [Bioconductor support site](https://support.bioconductor.org) and follow questions/discussions tagged with `bsgenome`.
 
 
-### Proposed contribution tasks
+## Proposed contribution tasks
 
 Tasks in a given group are closely related. If possible, try to choose your first task from a group where no task has been taken yet. Although it's not a requirement that the tasks in a given group be completed by the same applicant, it will be a more interesting learning experience if they are.
 
-#### First group of tasks (Dog)
+### First group of tasks (Dog)
 
 - Register UCSC genome `canFam6`: https://github.com/Bioconductor/GenomeInfoDb/issues/43
 
@@ -57,7 +57,7 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 - Forge BSgenome data package for NCBI assembly `Dog10K_Boxer_Tasha`: https://github.com/Bioconductor/BSgenome/issues/39
 
-#### Second group of tasks (Frog)
+### Second group of tasks (Frog)
 
 - Register UCSC genome `xenTro10`: https://github.com/Bioconductor/GenomeInfoDb/issues/46
 
@@ -71,7 +71,7 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 - Forge BSgenome data package for NCBI assembly `UCB_Xtro_10.0`: https://github.com/Bioconductor/BSgenome/issues/41
 
-#### Third group of tasks (Cat)
+### Third group of tasks (Cat)
 
 - Register UCSC genome `felCat9`: https://github.com/Bioconductor/GenomeInfoDb/issues/49
 
@@ -85,7 +85,7 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 - Forge BSgenome data package for NCBI assembly `Felis_catus_9.0`: https://github.com/Bioconductor/BSgenome/issues/43
 
-#### Forth group of tasks (Gorilla)
+### Forth group of tasks (Gorilla)
 
 - Register UCSC genome `gorGor6`: https://github.com/Bioconductor/GenomeInfoDb/issues/60
 
@@ -99,6 +99,6 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 - Forge BSgenome data package for NCBI assembly `Kamilah_GGO_v0`: https://github.com/Bioconductor/BSgenome/issues/45
 
-#### Remember to record your contributions on Outreachy
+### Remember to record your contributions on Outreachy
 
 You can record your contributions on Outreachy for this project at https://www.outreachy.org/outreachy-december-2022-internship-round/communities/bioconductor/refactor-the-bsgenomeforge-tools/contributions/
