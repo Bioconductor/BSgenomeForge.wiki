@@ -1,4 +1,4 @@
-Welcome Outreachy applicants!
+### Welcome Outreachy applicants!
 
 If you are interested to work on the "Refactor the BSgenomeForge tools" project, please get in touch with me. You can use my email (hpages.on.github at gmail.com), or direct message me (Hervé Pagès) on the community-bioc Slack at https://bioc-community.herokuapp.com/ (you'll need to register first). Quickly introduce yourself, nothing formal.
 
