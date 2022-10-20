@@ -95,6 +95,10 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 - Enable "offline mode" for `gorGor6`: https://github.com/Bioconductor/GenomeInfoDb/issues/63
 
+- Forge BSgenome data package for UCSC genome `gorGor6`: https://github.com/Bioconductor/BSgenome/issues/44
+
+- Forge BSgenome data package for NCBI assembly `Kamilah_GGO_v0`: https://github.com/Bioconductor/BSgenome/issues/45
+
 #### Remember to record your contributions on Outreachy
 
 You can record your contributions on Outreachy for this project at https://www.outreachy.org/outreachy-december-2022-internship-round/communities/bioconductor/refactor-the-bsgenomeforge-tools/contributions/
