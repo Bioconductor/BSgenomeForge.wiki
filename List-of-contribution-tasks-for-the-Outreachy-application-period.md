@@ -11,7 +11,7 @@ During the Outreachy application period, applicants need to get familiar with th
 
 ## System requirements
 
-- A computer with Linux, Mac OS, or other Unix-like OS. Make sure the system is a 64-bit system.
+- A computer with Linux, Mac OS, or other Unix-like OS. Make sure the system is a 64-bit system. Note that Windows can not be used for this project.
 
 - At least 6GB of RAM.
 
