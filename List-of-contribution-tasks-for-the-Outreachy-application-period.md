@@ -85,6 +85,16 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 - Forge BSgenome data package for NCBI assembly Felis_catus_9.0: https://github.com/Bioconductor/BSgenome/issues/43
 
+#### Forth group of tasks (Gorilla)
+
+- Register UCSC genome gorGor6: https://github.com/Bioconductor/GenomeInfoDb/issues/60
+
+- Register NCBI assembly Kamilah_GGO_v0: https://github.com/Bioconductor/GenomeInfoDb/issues/61
+
+- Link gorGor6 to Kamilah_GGO_v0: https://github.com/Bioconductor/GenomeInfoDb/issues/62
+
+- Enable "offline mode" for gorGor6: https://github.com/Bioconductor/GenomeInfoDb/issues/63
+
 #### Remember to record your contributions on Outreachy
 
 You can record your contributions on Outreachy for this project at https://www.outreachy.org/outreachy-december-2022-internship-round/communities/bioconductor/refactor-the-bsgenomeforge-tools/contributions/
