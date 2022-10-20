@@ -45,55 +45,55 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 #### First group of tasks (Dog)
 
-- Register UCSC genome canFam6: https://github.com/Bioconductor/GenomeInfoDb/issues/43
+- Register UCSC genome `canFam6`: https://github.com/Bioconductor/GenomeInfoDb/issues/43
 
-- Register NCBI assembly Dog10K_Boxer_Tasha: https://github.com/Bioconductor/GenomeInfoDb/issues/44
+- Register NCBI assembly `Dog10K_Boxer_Tasha`: https://github.com/Bioconductor/GenomeInfoDb/issues/44
 
-- Link canFam6 to Dog10K_Boxer_Tasha: https://github.com/Bioconductor/GenomeInfoDb/issues/45
+- Link `canFam6` to `Dog10K_Boxer_Tasha`: https://github.com/Bioconductor/GenomeInfoDb/issues/45
 
-- Enable "offline mode" for canFam6: https://github.com/Bioconductor/GenomeInfoDb/issues/55
+- Enable "offline mode" for `canFam6`: https://github.com/Bioconductor/GenomeInfoDb/issues/55
 
-- Forge BSgenome data package for UCSC genome canFam6: https://github.com/Bioconductor/BSgenome/issues/38
+- Forge BSgenome data package for UCSC genome `canFam6`: https://github.com/Bioconductor/BSgenome/issues/38
 
-- Forge BSgenome data package for NCBI assembly Dog10K_Boxer_Tasha: https://github.com/Bioconductor/BSgenome/issues/39
+- Forge BSgenome data package for NCBI assembly `Dog10K_Boxer_Tasha`: https://github.com/Bioconductor/BSgenome/issues/39
 
 #### Second group of tasks (Frog)
 
-- Register UCSC genome xenTro10: https://github.com/Bioconductor/GenomeInfoDb/issues/46
+- Register UCSC genome `xenTro10`: https://github.com/Bioconductor/GenomeInfoDb/issues/46
 
-- Register NCBI assembly UCB_Xtro_10.0: https://github.com/Bioconductor/GenomeInfoDb/issues/47
+- Register NCBI assembly `UCB_Xtro_10.0`: https://github.com/Bioconductor/GenomeInfoDb/issues/47
 
-- Link xenTro10 to UCB_Xtro_10.0: https://github.com/Bioconductor/GenomeInfoDb/issues/48
+- Link `xenTro10` to `UCB_Xtro_10.0`: https://github.com/Bioconductor/GenomeInfoDb/issues/48
 
-- Enable "offline mode" for xenTro10: https://github.com/Bioconductor/GenomeInfoDb/issues/56
+- Enable "offline mode" for `xenTro10`: https://github.com/Bioconductor/GenomeInfoDb/issues/56
 
-- Forge BSgenome data package for UCSC genome xenTro10: https://github.com/Bioconductor/BSgenome/issues/40
+- Forge BSgenome data package for UCSC genome `xenTro10`: https://github.com/Bioconductor/BSgenome/issues/40
 
-- Forge BSgenome data package for NCBI assembly UCB_Xtro_10.0: https://github.com/Bioconductor/BSgenome/issues/41
+- Forge BSgenome data package for NCBI assembly `UCB_Xtro_10.0`: https://github.com/Bioconductor/BSgenome/issues/41
 
 #### Third group of tasks (Cat)
 
-- Register UCSC genome felCat9: https://github.com/Bioconductor/GenomeInfoDb/issues/49
+- Register UCSC genome `felCat9`: https://github.com/Bioconductor/GenomeInfoDb/issues/49
 
-- Register NCBI assembly Felis_catus_9.0: https://github.com/Bioconductor/GenomeInfoDb/issues/50
+- Register NCBI assembly `Felis_catus_9.0`: https://github.com/Bioconductor/GenomeInfoDb/issues/50
 
-- Link felCat9 to Felis_catus_9.0: https://github.com/Bioconductor/GenomeInfoDb/issues/51
+- Link `felCat9` to `Felis_catus_9.0`: https://github.com/Bioconductor/GenomeInfoDb/issues/51
 
-- Enable "offline mode" for felCat9: https://github.com/Bioconductor/GenomeInfoDb/issues/57
+- Enable "offline mode" for `felCat9`: https://github.com/Bioconductor/GenomeInfoDb/issues/57
 
-- Forge BSgenome data package for UCSC genome felCat9: https://github.com/Bioconductor/BSgenome/issues/42
+- Forge BSgenome data package for UCSC genome `felCat9`: https://github.com/Bioconductor/BSgenome/issues/42
 
-- Forge BSgenome data package for NCBI assembly Felis_catus_9.0: https://github.com/Bioconductor/BSgenome/issues/43
+- Forge BSgenome data package for NCBI assembly `Felis_catus_9.0`: https://github.com/Bioconductor/BSgenome/issues/43
 
 #### Forth group of tasks (Gorilla)
 
-- Register UCSC genome gorGor6: https://github.com/Bioconductor/GenomeInfoDb/issues/60
+- Register UCSC genome `gorGor6`: https://github.com/Bioconductor/GenomeInfoDb/issues/60
 
-- Register NCBI assembly Kamilah_GGO_v0: https://github.com/Bioconductor/GenomeInfoDb/issues/61
+- Register NCBI assembly `Kamilah_GGO_v0`: https://github.com/Bioconductor/GenomeInfoDb/issues/61
 
-- Link gorGor6 to Kamilah_GGO_v0: https://github.com/Bioconductor/GenomeInfoDb/issues/62
+- Link `gorGor6` to `Kamilah_GGO_v0`: https://github.com/Bioconductor/GenomeInfoDb/issues/62
 
-- Enable "offline mode" for gorGor6: https://github.com/Bioconductor/GenomeInfoDb/issues/63
+- Enable "offline mode" for `gorGor6`: https://github.com/Bioconductor/GenomeInfoDb/issues/63
 
 #### Remember to record your contributions on Outreachy
 
