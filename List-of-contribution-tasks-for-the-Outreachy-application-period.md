@@ -101,6 +101,8 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 ### Additional tasks
 
+- Add `organism` argument to `registered_UCSC_genomes()`: https://github.com/Bioconductor/GenomeInfoDb/issues/72
+
 - Add `replace` argument to `forgeBSgenomeDataPkg()`: https://github.com/Bioconductor/BSgenome/issues/50
 
 more coming soon...
