@@ -105,6 +105,8 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 - Add `replace` argument to `forgeBSgenomeDataPkg()`: https://github.com/Bioconductor/BSgenome/issues/50
 
+- Implement, export, and document `downloadGenomicSequencesFromNCBI()` in **BSgenomeForge**: https://github.com/Bioconductor/BSgenomeForge/issues/1
+
 more coming soon...
 
 ### Remember to record your contributions on Outreachy
