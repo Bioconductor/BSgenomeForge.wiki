@@ -43,7 +43,7 @@ During the Outreachy application period, applicants need to get familiar with th
 
 Tasks in a given group are closely related. If possible, try to choose your first task from a group where no task has been taken yet. Although it's not a requirement that the tasks in a given group be completed by the same applicant, it will be a more interesting learning experience if they are.
 
-### First group of tasks (Dog)
+### First group of tasks (Dog :dog2:)
 
 - Register UCSC genome `canFam6`: https://github.com/Bioconductor/GenomeInfoDb/issues/43
 
@@ -57,7 +57,7 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 - Forge BSgenome data package for NCBI assembly `Dog10K_Boxer_Tasha`: https://github.com/Bioconductor/BSgenome/issues/39
 
-### Second group of tasks (Frog)
+### Second group of tasks (Frog :frog:)
 
 - Register UCSC genome `xenTro10`: https://github.com/Bioconductor/GenomeInfoDb/issues/46
 
@@ -71,7 +71,7 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 - Forge BSgenome data package for NCBI assembly `UCB_Xtro_10.0`: https://github.com/Bioconductor/BSgenome/issues/41
 
-### Third group of tasks (Cat)
+### Third group of tasks (Cat :cat2:)
 
 - Register UCSC genome `felCat9`: https://github.com/Bioconductor/GenomeInfoDb/issues/49
 
@@ -85,7 +85,7 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 - Forge BSgenome data package for NCBI assembly `Felis_catus_9.0`: https://github.com/Bioconductor/BSgenome/issues/43
 
-### Forth group of tasks (Gorilla)
+### Forth group of tasks (Gorilla :gorilla:)
 
 - Register UCSC genome `gorGor6`: https://github.com/Bioconductor/GenomeInfoDb/issues/60
 
