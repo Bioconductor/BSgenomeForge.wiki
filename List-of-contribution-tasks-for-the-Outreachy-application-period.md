@@ -45,45 +45,45 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 ### First group of tasks (Dog :dog2:)
 
-- Register UCSC genome `canFam6`: https://github.com/Bioconductor/GenomeInfoDb/issues/43
+- Register UCSC genome `canFam6`: https://github.com/Bioconductor/GenomeInfoDb/issues/43  :heavy_check_mark: 
 
-- Register NCBI assembly `Dog10K_Boxer_Tasha`: https://github.com/Bioconductor/GenomeInfoDb/issues/44
+- Register NCBI assembly `Dog10K_Boxer_Tasha`: https://github.com/Bioconductor/GenomeInfoDb/issues/44  :heavy_check_mark: 
 
-- Link `canFam6` to `Dog10K_Boxer_Tasha`: https://github.com/Bioconductor/GenomeInfoDb/issues/45
+- Link `canFam6` to `Dog10K_Boxer_Tasha`: https://github.com/Bioconductor/GenomeInfoDb/issues/45  :heavy_check_mark: 
 
-- Enable "offline mode" for `canFam6`: https://github.com/Bioconductor/GenomeInfoDb/issues/55
+- Enable "offline mode" for `canFam6`: https://github.com/Bioconductor/GenomeInfoDb/issues/55  :heavy_check_mark: 
 
-- Forge BSgenome data package for UCSC genome `canFam6`: https://github.com/Bioconductor/BSgenome/issues/38
+- Forge BSgenome data package for UCSC genome `canFam6`: https://github.com/Bioconductor/BSgenome/issues/38  :heavy_check_mark: 
 
-- Forge BSgenome data package for NCBI assembly `Dog10K_Boxer_Tasha`: https://github.com/Bioconductor/BSgenome/issues/39
+- Forge BSgenome data package for NCBI assembly `Dog10K_Boxer_Tasha`: https://github.com/Bioconductor/BSgenome/issues/39  :heavy_check_mark: 
 
 ### Second group of tasks (Frog :frog:)
 
-- Register UCSC genome `xenTro10`: https://github.com/Bioconductor/GenomeInfoDb/issues/46
+- Register UCSC genome `xenTro10`: https://github.com/Bioconductor/GenomeInfoDb/issues/46  :heavy_check_mark: 
 
-- Register NCBI assembly `UCB_Xtro_10.0`: https://github.com/Bioconductor/GenomeInfoDb/issues/47
+- Register NCBI assembly `UCB_Xtro_10.0`: https://github.com/Bioconductor/GenomeInfoDb/issues/47  :heavy_check_mark: 
 
-- Link `xenTro10` to `UCB_Xtro_10.0`: https://github.com/Bioconductor/GenomeInfoDb/issues/48
+- Link `xenTro10` to `UCB_Xtro_10.0`: https://github.com/Bioconductor/GenomeInfoDb/issues/48  :heavy_check_mark: 
 
-- Enable "offline mode" for `xenTro10`: https://github.com/Bioconductor/GenomeInfoDb/issues/56
+- Enable "offline mode" for `xenTro10`: https://github.com/Bioconductor/GenomeInfoDb/issues/56  :heavy_check_mark: 
 
-- Forge BSgenome data package for UCSC genome `xenTro10`: https://github.com/Bioconductor/BSgenome/issues/40
+- Forge BSgenome data package for UCSC genome `xenTro10`: https://github.com/Bioconductor/BSgenome/issues/40  :heavy_check_mark: 
 
-- Forge BSgenome data package for NCBI assembly `UCB_Xtro_10.0`: https://github.com/Bioconductor/BSgenome/issues/41
+- Forge BSgenome data package for NCBI assembly `UCB_Xtro_10.0`: https://github.com/Bioconductor/BSgenome/issues/41  :heavy_check_mark: 
 
 ### Third group of tasks (Cat :cat2:)
 
-- Register UCSC genome `felCat9`: https://github.com/Bioconductor/GenomeInfoDb/issues/49
+- Register UCSC genome `felCat9`: https://github.com/Bioconductor/GenomeInfoDb/issues/49  :heavy_check_mark: 
 
-- Register NCBI assembly `Felis_catus_9.0`: https://github.com/Bioconductor/GenomeInfoDb/issues/50
+- Register NCBI assembly `Felis_catus_9.0`: https://github.com/Bioconductor/GenomeInfoDb/issues/50  :heavy_check_mark: 
 
-- Link `felCat9` to `Felis_catus_9.0`: https://github.com/Bioconductor/GenomeInfoDb/issues/51
+- Link `felCat9` to `Felis_catus_9.0`: https://github.com/Bioconductor/GenomeInfoDb/issues/51  :heavy_check_mark: 
 
-- Enable "offline mode" for `felCat9`: https://github.com/Bioconductor/GenomeInfoDb/issues/57
+- Enable "offline mode" for `felCat9`: https://github.com/Bioconductor/GenomeInfoDb/issues/57  :heavy_check_mark: 
 
-- Forge BSgenome data package for UCSC genome `felCat9`: https://github.com/Bioconductor/BSgenome/issues/42
+- Forge BSgenome data package for UCSC genome `felCat9`: https://github.com/Bioconductor/BSgenome/issues/42  :heavy_check_mark: 
 
-- Forge BSgenome data package for NCBI assembly `Felis_catus_9.0`: https://github.com/Bioconductor/BSgenome/issues/43
+- Forge BSgenome data package for NCBI assembly `Felis_catus_9.0`: https://github.com/Bioconductor/BSgenome/issues/43  :heavy_check_mark: 
 
 ### Forth group of tasks (Gorilla :gorilla:)
 
@@ -101,15 +101,13 @@ Tasks in a given group are closely related. If possible, try to choose your firs
 
 ### Additional tasks
 
-- Add `organism` argument to `registered_UCSC_genomes()`: https://github.com/Bioconductor/GenomeInfoDb/issues/72
+- Add `organism` argument to `registered_UCSC_genomes()`: https://github.com/Bioconductor/GenomeInfoDb/issues/72  :heavy_check_mark: 
 
-- Add `replace` argument to `forgeBSgenomeDataPkg()`: https://github.com/Bioconductor/BSgenome/issues/50
+- Add `replace` argument to `forgeBSgenomeDataPkg()`: https://github.com/Bioconductor/BSgenome/issues/50  :heavy_check_mark: 
 
-- Implement, export, and document `downloadGenomicSequencesFromUCSC()` in **BSgenomeForge**: https://github.com/Bioconductor/BSgenomeForge/issues/2
+- Implement, export, and document `downloadGenomicSequencesFromUCSC()` in **BSgenomeForge**: https://github.com/Bioconductor/BSgenomeForge/issues/2  :heavy_check_mark: 
 
-- Implement, export, and document `downloadGenomicSequencesFromNCBI()` in **BSgenomeForge**: https://github.com/Bioconductor/BSgenomeForge/issues/1
-
-more coming soon...
+- Implement, export, and document `downloadGenomicSequencesFromNCBI()` in **BSgenomeForge**: https://github.com/Bioconductor/BSgenomeForge/issues/1  :heavy_check_mark: 
 
 ### Remember to record your contributions on Outreachy
 
