@@ -1,4 +1,4 @@
-**Internship Tasks**
+## Internship Tasks
 
 - Implement, test, and document `makeBSgenomeDataPkgFromUCSC()` for making a BSgenome data package from a UCSC genome.
 
@@ -14,7 +14,7 @@ Optional stretch goals:
 
 - Submit the **BSgenomeForge** package and follow up with the review process.
 
-**Estimated timeline**
+## Estimated timeline
 
 - Between to 3 and 6 weeks to implement the 2 main functions `makeBSgenomeDataPkgFromUCSC()` and `makeBSgenomeDataPkgFromNCBI()`.
 
