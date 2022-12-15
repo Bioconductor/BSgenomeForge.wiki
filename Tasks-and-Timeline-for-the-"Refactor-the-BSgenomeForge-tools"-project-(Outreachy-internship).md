@@ -20,6 +20,6 @@ Optional stretch goals:
 
 - Another 2 or 3 weeks to turn the **BSgenomeForge** package into a real package by adding man pages, unit tests, and a vignette.
 
-- Another 2 to 4 weeks to submit the package for inclusion in Bioconductor, and to followup with the submission process until acceptance.
+- Another 2 to 4 weeks to submit the package for inclusion in Bioconductor, and to follow up with the submission process until acceptance.
 
 - Depending on time, additional capabilities would be added to the package (in addition to the 2 main functions). This additional work could happen before, during, or after the package submission.
