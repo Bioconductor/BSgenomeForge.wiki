@@ -16,7 +16,7 @@ Optional stretch goals:
 
 ## Estimated timeline
 
-- Between to 3 and 6 weeks to implement the 2 main functions `forgeBSgenomeDataPkgFromUCSC()` and `forgeBSgenomeDataPkgFromNCBI()`.
+- Between 3 and 6 weeks to implement the 2 main functions `forgeBSgenomeDataPkgFromUCSC()` and `forgeBSgenomeDataPkgFromNCBI()`.
 
 - Another 2 or 3 weeks to turn the **BSgenomeForge** package into a real package by adding man pages, unit tests, and a vignette.
 
